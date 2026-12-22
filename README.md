@@ -23,6 +23,9 @@
   <a href="https://github.com/DonTranQuiL/entsoe_prijzen/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/entsoe_prijzen/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f" alt="HACS Validation">
   </a>
+  <a href="https://github.com/DonTranQuiL/entsoe_prijzen/actions/workflows/codeql.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/DonTranQuiL/entsoe_prijzen/codeql.yml?style=for-the-badge&label=CodeQL" alt="CodeQL">
+  </a>
 
   <!-- Code Quality -->
   <a href="https://github.com/pre-commit/pre-commit">
@@ -223,3 +226,8 @@ content: >-
 ```
 <img width="504" height="747" alt="{A1B9F634-537C-44C2-A797-697F810510F4}" src="https://github.com/user-attachments/assets/2ff18ea7-6b0c-43a6-b899-5ac4b4118ccc" />
 
+## 🔒 Beveiliging & Privacy
+
+- **Automatische beveiligingsscans:** Continu gescand bij elke commit, pull request en op een wekelijks schema met [GitHub CodeQL](https://github.com/DonTranQuiL/entsoe_prijzen/actions/workflows/codeql.yml) en **Dependabot**-kwetsbaarheidsmeldingen.
+- **Geen telemetrie of tracking:** Deze integratie verzamelt geen gebruiksgegevens en stuurt niets door naar derden — er wordt alleen gecommuniceerd met de ingestelde databron en je lokale Home Assistant-instantie.
+- **Verantwoord melden:** Privé melden van kwetsbaarheden (Private Vulnerability Reporting) is ingeschakeld. Zie [SECURITY.md](https://github.com/DonTranQuiL/entsoe_prijzen/security/policy) om een beveiligingsprobleem privé te melden.
